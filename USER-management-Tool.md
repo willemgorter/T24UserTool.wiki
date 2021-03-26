@@ -7,7 +7,9 @@ http://linx101122t0m:8080/TAFJServices/services/OFSService/Invoke?Request=
 (where the part starting with TAFJServices replaces the address of the Login screen starting with BrowserWeb). An example (it links to a T24 server, from if you have access to the server you can Ctrl-click on it):
 http://linx101122t0m:8080/TAFJServices/services/OFSService/Invoke?Request=ENQUIRY.SELECT,/I/PROCESS,WILLEMA/123456/IL0010001,DATES.LIST 
 will return, when pasted in Internet Explorer or Firefox:
+
 ![image](https://user-images.githubusercontent.com/73617378/112670625-70c71800-8e61-11eb-90c5-1505087ebf15.png)
+
 The excel tool uses this mechanism to execute the actions. It will execute an HTTP-GET request, and read the response. The VBA code for this is:
 ```VBA
 Set myRequest = New MSXML2.XMLHTTP60
