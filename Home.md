@@ -18,4 +18,4 @@ Here is the content index:
 * [Unauthorised records](https://github.com/willemgorter/T24UserTool/wiki/14.-Retrieve-Unauthorised-records-and-authorise)
 * [Download Data](https://github.com/willemgorter/T24UserTool/wiki/15.-Download-T24-Data)
 * [Generate menus](https://github.com/willemgorter/T24UserTool/wiki/16.-Generate-menus)
-* [Generate menus](https://github.com/willemgorter/T24UserTool/wiki/17.-Creating-a-dsf‐packager-Package)
+* [Creating and handling packages](https://github.com/willemgorter/T24UserTool/wiki/17.-Creating-a-dsf‐packager-Package)
