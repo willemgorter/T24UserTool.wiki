@@ -16,5 +16,5 @@ Here is the content index:
 * [Sample OFSML](https://github.com/willemgorter/T24UserTool/wiki/12.-Sample-OFSML-generation)
 * [EB.USER.ROLE and USER.SMS.GROUP](https://github.com/willemgorter/T24UserTool/wiki/13.-EB.USER.ROLES-and-USER.SMS.GROUPS)
 * [Unauthorised records](https://github.com/willemgorter/T24UserTool/wiki/14.-Retrieve-Unauthorised-records-and-authorise)
-* [Download Data](https://github.com/willemgorter/T24UserTool/wiki/15-Download-T24-Data)
-* [Generate menus](https://github.com/willemgorter/T24UserTool/wiki/16-Generate-menus)
+* [Download Data](https://github.com/willemgorter/T24UserTool/wiki/15.-Download-T24-Data)
+* [Generate menus](https://github.com/willemgorter/T24UserTool/wiki/16.-Generate-menus)
