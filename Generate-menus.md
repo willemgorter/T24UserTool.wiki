@@ -38,3 +38,5 @@ Alternatively, you can execute the changes by copying all the OFS strings, makin
 ## 16.5 Preparing a package
 When you click on "preparing a package", the tool will create a DL.DEFINE package for the list of records in column I.
 on a downloaded modelbank, you can find the package typically in C:\Temenos\R25\Env\Slot01\Data\T24\UD\F.DL.DATA (the first part depends on where you installed your modelbank), the directory that was generated will have the name "TMNS000-"<PackName> where PackName is the value you put in cell F2.
+
+![image](https://github.com/user-attachments/assets/4fd9589f-f7eb-4e88-970c-52d1c067dd14)
