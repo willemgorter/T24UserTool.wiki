@@ -19,3 +19,4 @@ Here is the content index:
 * [Download Data](https://github.com/willemgorter/T24UserTool/wiki/15.-Download-T24-Data)
 * [Generate menus](https://github.com/willemgorter/T24UserTool/wiki/16.-Generate-menus)
 * [Creating and handling packages](https://github.com/willemgorter/T24UserTool/wiki/17.-Creating-a-dsf‐packager-Package)
+* [Uploading changes to downloaded data](https://github.com/willemgorter/T24UserTool/wiki/18.-Creating-a-dsf‐packager-Package)
