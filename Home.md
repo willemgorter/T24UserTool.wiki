@@ -1,6 +1,6 @@
 Welcome to the T24UserTool wiki!
 
-The documentation for the tool is a word document in the repository, but is also accessible in this wiki.
+The documentation for the tool used to be a word document in the repository, but that version is very old. It is now accessible in this wiki.
 Here is the content index:
 * [The content index](https://github.com/willemgorter/T24UserTool/wiki/Home)
 * [Introduction](https://github.com/willemgorter/T24UserTool/wiki/02.-Introduction)
@@ -19,4 +19,4 @@ Here is the content index:
 * [Download Data](https://github.com/willemgorter/T24UserTool/wiki/15.-Download-T24-Data)
 * [Generate menus](https://github.com/willemgorter/T24UserTool/wiki/16.-Generate-menus)
 * [Creating and handling packages](https://github.com/willemgorter/T24UserTool/wiki/17.-Creating-a-dsf‐packager-Package)
-* [Uploading changes to downloaded data](https://github.com/willemgorter/T24UserTool/wiki/18.-Upload-Changes-to-downloaded-data)
+* [Uploading changes to downloaded data](https://github.com/willemgorter/T24UserTool/wiki/18.-Upload-Changes-to-downloaded-data) =>v7.6.10
